@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Number Guessing Game</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Number Guessing Game</h1>
+
+    <div class="info">
+      I'm thinking of a number between <strong>1</strong> and <strong>10</strong>. Try to guess it you have <strong>3</strong> attempts.
+    </div>
+
+    <div class="controls">
+      <input id="guessInput" type="number" min="1" max="10" placeholder="Guess 1 - 10" />
+      <button id="guessBtn" class="btn-primary">Guess</button>
+    </div>
+
+    <div class="message" id="message">You have <strong id="attemptsLeft"></strong> attempts left.</div>
+    <div class="attempts" id="hint"></div>
+
+    <div class="log" id="log" aria-live="polite"></div>
+
+    <div class="actions">
+      <button id="restartBtn" class="btn-danger">Restart</button>
+      <button id="revealBtn">Reveal Answer</button>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
